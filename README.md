@@ -6,6 +6,8 @@
 
 I turn ambiguous business problems into runnable AI systems — from rapid prototypes to tested, deployable workflows.
 
+**[jettlin.cc](https://jettlin.cc)** · **[SlopCheck](https://slopcheck.jettlin.cc)** · **[llms.txt Generator](https://slopcheck.jettlin.cc/tools/llms-txt-generator/)** · **[Headers Generator](https://slopcheck.jettlin.cc/tools/security-headers-generator/)**
+
 </div>
 
 ## What I do
@@ -19,6 +21,9 @@ I turn ambiguous business problems into runnable AI systems — from rapid proto
 
 | Project | What it demonstrates | Stack |
 |---|---|---|
+| [SlopCheck](https://slopcheck.jettlin.cc) | Zero-LLM pre-launch security auditor: slopsquatting (npm/PyPI), masked secret leaks, GitHub repo scan, `CLAUDE.md`/MCP token tax & drop-in `llms.txt` | Cloudflare Workers, D1, MCP |
+| [AgentCostLab](https://jettlin927.github.io/agentcostlab/) | Multi-turn AI agent token, prompt-cache & Pareto routing cost simulator across 26 LLMs | TypeScript, React, Workers |
+| [local-sub-skill](https://github.com/Jettlin927/local-sub-skill) | 100% local video subtitle & translation CLI / Agent skill (Whisper + Ollama) | Node.js, Python |
 | [AgentCarry](https://github.com/Jettlin927/agentcarry) | Evidence-backed task handoff across coding agents, with explicit transfer loss and benchmark validation | TypeScript, Node.js, Vitest |
 | [Quantitative Trading](https://github.com/Jettlin927/Quantitative_trading) | A reproducible research platform with data pipelines, APIs, workers, PostgreSQL, frontend, tests, and deployment gates | Python, FastAPI, React, PostgreSQL, Docker |
 | [CC Visual](https://github.com/Jettlin927/cc-visual) | A real-time pixel dashboard for observing Claude Code and Codex sessions | TypeScript, Express, Canvas, SQLite, SSE |
@@ -41,3 +46,9 @@ The common thread is simple: **understand the problem, build the smallest useful
 ---
 
 中文简介：我关注 AI Agent、MCP、企业 AI 系统和开发者工具，擅长把模糊业务问题拆成可验证 Demo，并继续推进为可运行、可测试、可交付的系统。
+
+## Field Notes ([jettlin.cc](https://jettlin.cc))
+
+- [Preventing Slopsquatting in AI-Built Apps](https://jettlin.cc/notes/preventing-slopsquatting/)
+- [The Quadratic Token Tax of Multi-Turn AI Agents](https://jettlin.cc/notes/multi-turn-agent-token-tax/)
+- [Shipping Zero-LLM Micro-SaaS on Cloudflare Workers](https://jettlin.cc/notes/zero-llm-cloudflare-saas/)
